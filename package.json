@@ -1,0 +1,13 @@
+{
+  "name": "fire-sword-web",
+  "version": "0.2.0",
+  "main": "server/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

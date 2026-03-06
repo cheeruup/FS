@@ -1,0 +1,12 @@
+{
+  "starting": {
+    "hp": 10,
+    "gold": 3,
+
+    "weaponName": "일반무기",
+    "armorName": "일반방어",
+
+    "weaponAtk": 3,
+    "armorDef": 1
+  }
+}

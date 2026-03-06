@@ -1,0 +1,24 @@
+{
+  "normal": [
+    { "tier":"normal", "id":"goblin", "name":"고블린", "count":5, "hp":3, "def":0, "atk":1, "loot": { "tier":"normal", "pick":"weapon_or_armor", "gold":1 }, "bonus": { "op":">", "dice":3 } },
+    { "tier":"normal", "id":"orc", "name":"오크", "count":5, "hp":3, "def":0, "atk":1, "loot": { "tier":"normal", "pick":"weapon_or_armor", "gold":1 }, "bonus": { "op":">", "dice":3 } },
+    { "tier":"normal", "id":"wolf", "name":"늑대", "count":5, "hp":3, "def":0, "atk":1, "loot": { "tier":"normal", "pick":"weapon_or_armor", "gold":1 }, "bonus": { "op":">", "dice":3 } },
+    { "tier":"normal", "id":"undead", "name":"언데드", "count":5, "hp":3, "def":0, "atk":1, "loot": { "tier":"normal", "pick":"weapon_or_armor", "gold":1 }, "bonus": { "op":">", "dice":3 } },
+    { "tier":"normal", "id":"desert_worm", "name":"사막벌레", "count":5, "hp":4, "def":0, "atk":1, "loot": { "tier":"normal", "pick":"weapon_or_armor", "gold":1 }, "bonus": { "op":">", "dice":3 } },
+    { "tier":"normal", "id":"jdw", "name":"정동훈", "count":5, "hp":4, "def":0, "atk":1, "loot": { "tier":"normal", "pick":"weapon_or_armor", "gold":1 }, "bonus": { "op":">", "dice":3 } }
+  ],
+  "magic": [
+    { "tier":"magic", "id":"giant_spider", "name":"거대거미", "count":3, "hp":7, "def":1, "atk":3, "loot": { "tier":"magic", "pick":"weapon_or_armor", "gold":5 }, "bonus": { "op":">", "dice":4 } },
+    { "tier":"magic", "id":"forest_witch", "name":"숲속의마녀", "count":3, "hp":7, "def":1, "atk":3, "loot": { "tier":"magic", "pick":"weapon_or_armor", "gold":5 }, "bonus": { "op":">", "dice":4 } },
+    { "tier":"magic", "id":"black_panther", "name":"흑표범", "count":3, "hp":8, "def":1, "atk":3, "loot": { "tier":"magic", "pick":"weapon_or_armor", "gold":5 }, "bonus": { "op":">", "dice":4 } },
+    { "tier":"magic", "id":"baby_dragon", "name":"새끼드래곤", "count":3, "hp":8, "def":1, "atk":3, "loot": { "tier":"magic", "pick":"weapon_or_armor", "gold":5 }, "bonus": { "op":">", "dice":4 } },
+    { "tier":"magic", "id":"sjh", "name":"신중훈", "count":3, "hp":9, "def":1, "atk":3, "loot": { "tier":"magic", "pick":"weapon_or_armor", "gold":5 }, "bonus": { "op":">", "dice":4 } }
+  ],
+  "unique": [
+    { "tier":"unique", "id":"fire_dragon", "name":"화염드래곤", "count":1, "hp":25, "def":2, "atk":5, "loot": { "tier":"unique", "pick":"weapon", "gold":10, "trophyToken":true }, "bonus": { "op":">", "dice":5 } },
+    { "tier":"unique", "id":"kim_ringi", "name":"김린기", "count":1, "hp":24, "def":2, "atk":5, "loot": { "tier":"unique", "pick":"armor", "gold":10, "trophyToken":true }, "bonus": { "op":">", "dice":5 } },
+    { "tier":"unique", "id":"kamen", "name":"어둠의왕카멘", "count":1, "hp":23, "def":2, "atk":5, "loot": { "tier":"unique", "pick":"weapon", "gold":10, "trophyToken":true }, "bonus": { "op":">", "dice":5 } },
+    { "tier":"unique", "id":"ice_witch", "name":"얼음마녀", "count":1, "hp":23, "def":2, "atk":5, "loot": { "tier":"unique", "pick":"weapon", "gold":10, "trophyToken":true }, "bonus": { "op":">", "dice":5 } },
+    { "tier":"unique", "id":"lion_king_richard", "name":"사자왕리차드", "count":1, "hp":21, "def":2, "atk":5, "loot": { "tier":"unique", "pick":"armor", "gold":10, "trophyToken":true }, "bonus": { "op":">", "dice":5 } }
+  ]
+}

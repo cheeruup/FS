@@ -1,0 +1,25 @@
+{
+  "upgrades": [
+    { "to":"magic_weapon", "name":"매직 무기", "atk":7, "cost": { "either": [ { "normal_weapon":3 }, { "normal_weapon":1, "gold":5 } ] } },
+    { "to":"magic_armor",  "name":"매직 방어구", "def":2, "cost": { "either": [ { "normal_armor":3 }, { "normal_armor":1, "gold":5 } ] } },
+
+    { "to":"unique_weapon", "name":"유니크 무기", "atk":10, "cost": { "either": [ { "magic_weapon":3 }, { "magic_weapon":1, "gold":15 } ] } },
+    { "to":"unique_armor",  "name":"유니크 방어구", "def":4,  "cost": { "either": [ { "magic_armor":3 }, { "magic_armor":1, "gold":15 } ] } }
+  ],
+  "treasures": [
+    { "id":"lucky_coin", "name":"행운의 동전", "gold":5, "effect":"몬스터 처치 시 골드 +1 추가" },
+    { "id":"angel_feather", "name":"천사의 깃털", "gold":5, "effect":"피격 시 데미지 -1" },
+    { "id":"golden_magnifier", "name":"황금 돋보기", "gold":5, "effect":"보상 2배 도박 주사위 +1" },
+    { "id":"knight_spirit", "name":"기사의 기운", "gold":5, "effect":"공격 시 데미지 +2" },
+    { "id":"fire_ring", "name":"불의 반지", "gold":5, "effect":"공격한 몬스터 양 옆 몬스터에 데미지 +1" }
+  ],
+  "consumables": [
+    { "id":"golden_apple", "name":"황금 사과", "gold":1, "effect":"체력 +2" },
+    { "id":"pc_feast", "name":"pc방만찬", "gold":3, "effect":"체력 전체 회복" },
+    { "id":"whetstone", "name":"장인의 숫돌", "gold":2, "effect":"다음 공격 데미지 +3" },
+    { "id":"merchant_map", "name":"상인의 지도", "gold":2, "effect":"필드 몬스터 6장 교체" }
+  ],
+  "rule": {
+    "consumableLimitPerTurn": 1
+  }
+}

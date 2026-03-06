@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>불의검 PVE</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="title">
+        <div class="game">불의검</div>
+        <div class="mode">PVE</div>
+      </div>
+
+      <div class="room">
+        <input id="roomNo" class="room__input" type="text" placeholder="방번호" />
+        <button id="joinBtn" class="btn">방입장</button>
+      </div>
+    </header>
+
+    <main class="grid2" id="playersTopGrid"></main>
+
+    <section class="card monsters">
+      <div class="monster-grid" id="monsterGrid"></div>
+
+      <div class="field-under">
+        <div class="field-actions">
+          <button id="diceBtn" class="iconbtn iconbtn--action" type="button">🎲</button>
+          <button id="endTurnBtn" class="iconbtn iconbtn--action" type="button">▶</button>
+        </div>
+        <div class="field-note">*1.몬스터(HP/공/방)공격 - 2.주사위(도박) - 3.턴종료(상점이용자유)</div>
+      </div>
+    </section>
+
+    <section class="card shop">
+      <div class="shop-row">
+        <div class="shop-label">강화장비</div>
+        <div class="shop-items" id="upgradeBar"></div>
+      </div>
+
+      <div class="shop-row">
+        <div class="shop-label">장신구상점</div>
+        <div class="shop-items" id="treasureBar"></div>
+      </div>
+
+      <div class="shop-row">
+        <div class="shop-label">소모품상점</div>
+        <div class="shop-items" id="consumableBar"></div>
+      </div>
+    </section>
+
+    <section style="margin-top:12px">
+      <main class="grid2" id="playersBottomGrid"></main>
+    </section>
+
+    <footer class="footer">
+      <div class="hint">몬스터/상인/밸런스는 config JSON만 수정하면 됩니다. UI는 state 기반 루프 렌더링입니다.</div>
+    </footer>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="./client.js"></script>
+</body>
+</html>
